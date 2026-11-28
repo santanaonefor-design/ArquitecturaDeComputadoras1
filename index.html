@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio académico de Arquitectura de Computadoras. Instituto Tecnológico de Saltillo.">
+  <title>Arquitectura de Computadoras | Portafolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Volver al inicio">
+        <span><strong>ARQ<span class="brand-accent">COMP</span></strong><small>PORTAFOLIO ACADÉMICO</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">☰</button>
+      <nav id="menu-principal" class="nav" aria-label="Navegación principal">
+        <a class="active" href="#inicio">Inicio</a>
+        <a href="#unidades">Unidades</a>
+        <a href="#unidad-1">Unidad I</a>
+        <a href="#unidad-2">Unidad II</a>
+        <a href="#unidad-3">Unidad III</a>
+        <a href="#unidad-4">Unidad IV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="glow glow-one" aria-hidden="true"></div>
+      <div class="glow glow-two" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="status-dot"></span> TECNM • INSTITUTO TECNOLÓGICO DE SALTILLO</span>
+          <h1>Arquitectura de <span>Computadoras</span></h1>
+          <p class="hero-description">Página web del <strong>Proyecto Final</strong> de la materia <strong>Arquitectura de Computadoras</strong>, correspondiente al semestre <strong>Agosto – Diciembre 2026</strong>. Realizada por <strong>Luis Eduardo Santana Castillo</strong>, estudiante de <strong>Ingeniería en Sistemas Computacionales</strong> del <strong>Instituto Tecnológico de Saltillo</strong>, impartida por el docente <strong>Ing. Miguel Maldonado Leza</strong>.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#unidades">Explorar unidades <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="https://saltillo.tecnm.mx/" target="_blank" rel="noopener noreferrer">Página Oficial del Tec <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="https://www.facebook.com/TecNMSaltillo" target="_blank" rel="noopener noreferrer">Facebook ITSaltillo <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <div><span class="meta-label">ESTUDIANTE</span><strong>Luis Eduardo Santana Castillo</strong></div>
+            <div><span class="meta-label">DOCENTE</span><strong>Ing. Miguel Maldonado Leza</strong></div>
+            <div><span class="meta-label">PERIODO</span><strong>Agosto – Diciembre 2026</strong></div>
+          </div>
+        </div>
+        <div class="hero-art logo-art">
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="logo-frame">
+            <img class="its-logo" src="https://solentt.github.io/ProyectoArquitecturaDeComputadoras.github.io/assets/INICIO/ITS.png" alt="Escudo del Instituto Tecnológico de Saltillo">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="unidades" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">4 UNIDADES • RESUMEN DEL CURSO</span>
+            <h2>Unidades académicas</h2>
+            <p>Selecciona cualquier unidad para ir a su temario detallado, exposiciones y materiales PDF.</p>
+          </div>
+          <span class="section-count">01 — 04</span>
+        </div>
+        <div class="unit-grid">
+          <a class="unit-card" href="#unidad-1">
+            <span class="unit-number">UNIDAD I • 1.1 → 1.2.5</span>
+            <div class="card-icon" aria-hidden="true">▦</div>
+            <h3>Fundamentos</h3>
+            <p>Modelos Von Neumann y Harvard, memoria RAM/Caché, E/S, buses e interrupciones.</p>
+            <span class="card-status">4 PDFs · Entrar ↓</span>
+          </a>
+          <a class="unit-card" href="#unidad-2">
+            <span class="unit-number">UNIDAD II • 2.1 → 2.4</span>
+            <div class="card-icon" aria-hidden="true">◈</div>
+            <h3>Organización</h3>
+            <p>CPU, registros PC, IR, MAR, MBR, ciclo Fetch-Decode-Execute y modos de direccionamiento.</p>
+            <span class="card-status">1 PDF · Entrar ↓</span>
+          </a>
+          <a class="unit-card" href="#unidad-3">
+            <span class="unit-number">UNIDAD III • 3.1 → 3.3.3</span>
+            <div class="card-icon" aria-hidden="true">⌁</div>
+            <h3>Chipset</h3>
+            <p>Chipset, CPU, buses, E/S, DMA, almacenamiento y ambientes de servicio.</p>
+            <span class="card-status">1 PDF · Entrar ↓</span>
+          </a>
+          <a class="unit-card" href="#unidad-4">
+            <span class="unit-number">UNIDAD IV • 4.1 → 4.5</span>
+            <div class="card-icon" aria-hidden="true">⬡</div>
+            <h3>Paralela</h3>
+            <p>Computación Paralela, Ley de Amdahl, memoria compartida y memoria distribuida.</p>
+            <span class="card-status">2 PDFs · Entrar ↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="unidad-1" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">UNIDAD I • FUNDAMENTOS (1.1 → 1.2.5)</span>
+            <h2>Exposiciones Unidad I</h2>
+            <p>Modelos de arquitectura, componentes internos de la CPU, jerarquía de memoria, buses e interrupciones.</p>
+          </div>
+          <span class="section-count">4 EXPOSICIONES</span>
+        </div>
+        <div class="topic-grid">
+          <article class="topic-card">
+            <div class="topic-top">
+              <span class="unit-number">EXPOSICIÓN 1 • 1.1 – 1.1.3</span>
+              <span class="file-tag">Unidad1.pdf</span>
+            </div>
+            <h3>Modelos de Arquitecturas</h3>
+            <ul class="topic-list">
+              <li><strong>Von Neumann:</strong> Memoria unificada para datos e instrucciones.</li>
+              <li><strong>Harvard:</strong> Memorias separadas para datos e instrucciones.</li>
+              <li><strong>Pipelining:</strong> Búsqueda, decodificación y ejecución segmentada.</li>
+              <li><strong>Multiprocesamiento:</strong> Procesamiento paralelo SIMD / MIMD.</li>
+            </ul>
+            <div class="topic-actions">
+              <button type="button" class="card-status modal-trigger" data-modal="exp1">Entrar · Info larga</button>
+              <a class="pdf-link" href="https://stunning-brioche-1a3b29.netlify.app/Unidad1.pdf" target="_blank" rel="noopener noreferrer">Ver PDF ↗</a>
+            </div>
+          </article>
+
+          <article class="topic-card">
+            <div class="topic-top">
+              <span class="unit-number">EXPOSICIÓN 2 • 1.2 – 1.2.1</span>
+              <span class="file-tag">unidad1 2.pdf</span>
+            </div>
+            <h3>Análisis de los Componentes</h3>
+            <ul class="topic-list">
+              <li><strong>CPU:</strong> Unidad de Control, ALU y Registros internos.</li>
+              <li><strong>Ciclo:</strong> Buscar → Decodificar → Ejecutar.</li>
+              <li><strong>ALU:</strong> Operaciones aritméticas y lógicas (Ej: 5 + 3 = 8).</li>
+              <li><strong>Buses:</strong> Buses de Datos, Direcciones y Control.</li>
+            </ul>
+            <div class="topic-actions">
+              <button type="button" class="card-status modal-trigger" data-modal="exp2">Entrar · Info larga</button>
+              <a class="pdf-link" href="https://stunning-brioche-1a3b29.netlify.app/unidad1%202.pdf" target="_blank" rel="noopener noreferrer">Ver PDF ↗</a>
+            </div>
+          </article>
+
+          <article class="topic-card">
+            <div class="topic-top">
+              <span class="unit-number">EXPOSICIÓN 3 • 1.2.2 – 1.2.3</span>
+              <span class="file-tag">unidad1..pdf</span>
+            </div>
+            <h3>Memoria y Entrada / Salida</h3>
+            <ul class="topic-list">
+              <li><strong>1.2.2 Memoria:</strong> Memoria principal RAM vs Caché L1, L2 y L3.</li>
+              <li><strong>1.2.3 E/S:</strong> E/S Programada, por Interrupciones y DMA.</li>
+            </ul>
+            <div class="team-badge">Equipo 1 · Zayda</div>
+            <div class="topic-actions">
+              <button type="button" class="card-status modal-trigger" data-modal="exp3">Entrar · Info larga</button>
+              <a class="pdf-link" href="https://stunning-brioche-1a3b29.netlify.app/unidad1..pdf" target="_blank" rel="noopener noreferrer">Ver PDF ↗</a>
+            </div>
+          </article>
+
+          <article class="topic-card">
+            <div class="topic-top">
+              <span class="unit-number">EXPOSICIÓN 4 • 1.2.4 – 1.2.5</span>
+              <span class="file-tag">unidad1.1.pdf</span>
+            </div>
+            <h3>Buses e Interrupciones</h3>
+            <ul class="topic-list">
+              <li><strong>1.2.4 Buses:</strong> Ancho de banda, frecuencia y latencia.</li>
+              <li><strong>Tipos de bus:</strong> PCIe, USB, SATA.</li>
+              <li><strong>1.2.5 Interrupciones:</strong> Peticiones IRQ y rutinas ISR.</li>
+            </ul>
+            <div class="topic-actions">
+              <button type="button" class="card-status modal-trigger" data-modal="exp4">Entrar · Info larga</button>
+              <a class="pdf-link" href="https://stunning-brioche-1a3b29.netlify.app/unidad1.1.pdf" target="_blank" rel="noopener noreferrer">Ver PDF ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="unidad-2" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">UNIDAD II • ORGANIZACIÓN DEL PROCESADOR (2.1 → 2.4)</span>
+            <h2>Unidad II · Exposición 5</h2>
+            <p>Estructura interna de la CPU, registros fundamentales, ciclo de instrucción y ejemplos prácticos de direccionamiento.</p>
+          </div>
+          <span class="section-count">EXPOSICIÓN 05</span>
+        </div>
+        <div class="two-col-grid">
+          <article class="topic-card">
+            <div class="topic-top">
+              <span class="unit-number">EXPOSICIÓN 5 • 2.1 – 2.4</span>
+              <span class="file-tag">unidad2.pdf</span>
+            </div>
+            <h3>Estructura y Funcionamiento del Procesador</h3>
+            <ul class="topic-list">
+              <li><strong>2.1 Organización:</strong> Unidad de Control, ALU y Banco de Registros.</li>
+              <li><strong>2.2 Registros:</strong> PC (Program Counter), IR (Instruction Register), MAR y MBR.</li>
+              <li><strong>2.3 Ciclo:</strong> Fetch – Decode – Execute.</li>
+              <li><strong>2.4 Direccionamiento:</strong> Inmediato, Directo, Por Registro, Indirecto e Indexado.</li>
+            </ul>
+            <div class="team-badge">Braulio Acosta • Cristian Flores • Samuel Hernández</div>
+            <div class="topic-actions">
+              <button type="button" class="card-status modal-trigger" data-modal="exp5">Entrar · Info larga</button>
+              <a class="pdf-link" href="https://stunning-brioche-1a3b29.netlify.app/unidad2.pdf" target="_blank" rel="noopener noreferrer">Ver PDF ↗</a>
+            </div>
+          </article>
+
+          <article class="topic-card study-card">
+            <div class="topic-top">
+              <span class="unit-number">PARA ESTUDIAR • ENSAMBLADOR</span>
+              <span class="file-tag">GUÍA RÁPIDA</span>
+            </div>
+            <h3>Ejemplos clave U2 · Modos de Direccionamiento</h3>
+            <ul class="code-list">
+              <li><code>MOV AX, 0ABCDh</code> <span>Inmediato</span></li>
+              <li><code>MOV BX, [1234H]</code> <span>Directo</span></li>
+              <li><code>MOV AX, CX</code> <span>Por Registro</span></li>
+              <li><code>MOV AX, [BX]</code> <span>Indirecto</span></li>
+              <li><code>MOV AX, [BX+SI+8]</code> <span>Indexado</span></li>
+            </ul>
+            <div class="topic-actions">
+              <button type="button" class="card-status modal-trigger" data-modal="u2ejemplos">Ver explicación de cada modo</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="unidad-3" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">UNIDAD III • CHIPSET Y AMBIENTES DE SERVICIO (3.1 → 3.3.3)</span>
+            <h2>Unidad III · Exposición 6</h2>
+            <p>Arquitectura de la tarjeta madre, puentes Norte/Sur, dispositivos de almacenamiento y aplicaciones empresariales.</p>
+          </div>
+          <span class="section-count">2 PARTES</span>
+        </div>
+        <div class="two-col-grid">
+          <article class="topic-card">
+            <div class="topic-top">
+              <span class="unit-number">PARTE 1 • 3.1</span>
+              <span class="file-tag">unidad3-chipset.pdf</span>
+            </div>
+            <h3>Chipset · Arquitectura, CPU, Buses, E/S e Interrupciones</h3>
+            <ul class="topic-list">
+              <li><strong>3.1 Chipset:</strong> Orquesta la comunicación de toda la tarjeta madre.</li>
+              <li><strong>3.1.1 CPU:</strong> ALU, Registros y Unidad de Control (Ej: 5 + 3 = 8).</li>
+              <li><strong>3.1.2 Buses:</strong> FSB (Front Side Bus), Northbridge y Southbridge.</li>
+              <li><strong>3.1.5 DMA:</strong> Transferencia directa a memoria sin intervención de la CPU.</li>
+              <li><strong>3.1.8 Video:</strong> Controladores gráficos y estándar VGA.</li>
+            </ul>
+            <div class="topic-actions">
+              <button type="button" class="card-status modal-trigger" data-modal="exp6p1">Entrar · Info larga</button>
+              <a class="pdf-link" href="https://stunning-brioche-1a3b29.netlify.app/unidad3-chipset.pdf" target="_blank" rel="noopener noreferrer">Ver PDF ↗</a>
+            </div>
+          </article>
+
+          <article class="topic-card">
+            <div class="topic-top">
+              <span class="unit-number">PARTE 2 • 3.2 – 3.3</span>
+              <span class="file-tag">unidad3-chipset.pdf</span>
+            </div>
+            <h3>Chipset · Aplicaciones y Ambientes de Servicio</h3>
+            <ul class="topic-list">
+              <li><strong>3.2.1 E/S:</strong> Comunicación entre la CPU y el mundo exterior.</li>
+              <li><strong>3.2.2 / 3.2.3 Almacenamiento:</strong> SD, SSD, USB 3.2 (hasta 20 Gbps), HDD y Nube.</li>
+              <li><strong>3.3.1 Negocios:</strong> Estrategia competitiva y fuerzas de Porter.</li>
+              <li><strong>3.3.2 Industria:</strong> Automatización con PLC, SCADA y sistemas ERP.</li>
+            </ul>
+            <div class="team-badge">Alondra Nolasco Moreno • Mytzi Joselin Arredondo Arzola • Ricardo Jahziel Velasco Castro</div>
+            <div class="topic-actions">
+              <button type="button" class="card-status modal-trigger" data-modal="exp6p2">Entrar · Info larga</button>
+              <a class="pdf-link" href="https://stunning-brioche-1a3b29.netlify.app/unidad3-chipset.pdf" target="_blank" rel="noopener noreferrer">Ver PDF ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="unidad-4" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">UNIDAD IV • COMPUTACIÓN PARALELA (4.1 → 4.5)</span>
+            <h2>Unidad IV · Exposiciones 7 y 8</h2>
+            <p>Procesamiento paralelo, Ley de Amdahl, topologías de red y arquitecturas de memoria compartida y distribuida.</p>
+          </div>
+          <span class="section-count">EXPOSICIONES 07 — 08</span>
+        </div>
+        <div class="two-col-grid">
+          <article class="topic-card">
+            <div class="topic-top">
+              <span class="unit-number">EXPOSICIÓN 7 • 4.1 – 4.3</span>
+              <span class="file-tag">unidad4-parte 1.pdf</span>
+            </div>
+            <h3>Computación Paralela · Aspectos Básicos y Memoria Compartida</h3>
+            <ul class="topic-list">
+              <li><strong>4.1 Aspectos Básicos:</strong> División de problemas complejos, Core, Thread y Ley de Amdahl.</li>
+              <li><strong>4.2 Tipos de paralelismo:</strong> A nivel de Bit, ILP (instrucción), TLP (hilos) y Tarea.</li>
+              <li><strong>4.3 Memoria Compartida:</strong> Múltiples procesadores accediendo a un solo espacio de direcciones.</li>
+            </ul>
+            <div class="team-badge">Héctor Emiliano Morán Briceño • Vanesa Yamileth Estrada Lumbreras • Luis Eduardo Santana Castillo</div>
+            <div class="topic-actions">
+              <button type="button" class="card-status modal-trigger" data-modal="exp7">Entrar · Info larga</button>
+              <a class="pdf-link" href="https://stunning-brioche-1a3b29.netlify.app/unidad4-parte%201.pdf" target="_blank" rel="noopener noreferrer">Ver PDF ↗</a>
+            </div>
+          </article>
+
+          <article class="topic-card">
+            <div class="topic-top">
+              <span class="unit-number">EXPOSICIÓN 8 • 4.3.1 – 4.5</span>
+              <span class="file-tag">unidad4-parte2.pdf</span>
+            </div>
+            <h3>Memoria Distribuida, Redes de Interconexión y Casos</h3>
+            <ul class="topic-list">
+              <li><strong>4.3.1 Redes Dinámicas:</strong> Bus compartido, crossbar y redes multietapa.</li>
+              <li><strong>4.4 Memoria Distribuida:</strong> Paso de mensajes entre nodos y clústeres de cómputo.</li>
+              <li><strong>4.4.1 Redes Estáticas:</strong> Topologías Anillo, Malla, Árbol e Hipercubo.</li>
+              <li><strong>4.5 Casos de Estudio:</strong> Supercomputadoras, Centros de datos y Banca.</li>
+            </ul>
+            <div class="team-badge">Héctor Emiliano Morán Briceño • Vanesa Yamileth Estrada Lumbreras • Luis Eduardo Santana Castillo</div>
+            <div class="topic-actions">
+              <button type="button" class="card-status modal-trigger" data-modal="exp8">Entrar · Info larga</button>
+              <a class="pdf-link" href="https://stunning-brioche-1a3b29.netlify.app/unidad4-parte2.pdf" target="_blank" rel="noopener noreferrer">Ver PDF ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="info-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-window">
+      <div class="modal-header">
+        <div>
+          <span id="modal-kicker" class="section-kicker">DETALLE DEL SUBTEMA</span>
+          <h3 id="modal-title">Título del subtema</h3>
+        </div>
+        <button type="button" id="modal-close" class="modal-close" aria-label="Cerrar ventana">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div class="modal-footer">
+        <a id="modal-pdf" class="button button-primary" href="#" target="_blank" rel="noopener noreferrer">Abrir PDF de la exposición ↗</a>
+        <button type="button" id="modal-close-btn" class="button button-secondary">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> · Arquitectura de Computadoras · Luis Eduardo Santana Castillo · Docente: Ing. Miguel Maldonado Leza</span>
+      <div class="footer-links">
+        <a href="https://saltillo.tecnm.mx/" target="_blank" rel="noopener noreferrer">Portal Oficial TecNM</a>
+        <span>·</span>
+        <a href="https://www.facebook.com/TecNMSaltillo" target="_blank" rel="noopener noreferrer">Facebook ITSaltillo</a>
+        <span>·</span>
+        <span>Instituto Tecnológico de Saltillo</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
